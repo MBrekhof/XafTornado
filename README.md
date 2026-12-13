@@ -289,6 +289,8 @@ Three layers, described in [DOCS/TESTING.md](DOCS/TESTING.md). What gets tested 
 
 ## Changelog
 
+**2026-12-13** — LlmTornado 3.8.87 (AI-014): five upstream bug-fix releases, no behaviour change for this app.
+
 **2026-11-04** — LlmTornado 3.8.82 and DevExpress 26.1.6 (AI-013, DX-261-6): Claude Opus 5.5, Sonnet 5.5 and Haiku 5.5 in the model picker, Claude Opus 4.8 removed, cache-read tokens in the usage log. Upstream changes reviewed in [DOCS/REVIEW-2026-11-04-llmtornado.md](DOCS/REVIEW-2026-11-04-llmtornado.md).
 
 **2026-10-08** — `get_current_user_permissions` tool (AI-011): the signed-in user's roles and type-level read/create/write/delete flags per AI-visible entity, so the assistant can answer "what can I do?" before starting work that would be denied. 13 tools, 71 tool-level tests.
