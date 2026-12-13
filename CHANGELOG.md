@@ -2,6 +2,10 @@
 
 All notable changes to XafTornado. Card ids (`SEC-001`, `AI-007`, ...) refer to the ContextBoard project; PR numbers to this repository.
 
+## 2026-12-13 — LlmTornado 3.8.87
+
+- **AI-014** — LlmTornado 3.8.82 → 3.8.87 (five upstream bug-fix releases, no API change). Nothing on our path changes: the tool loop sets `FunctionResult` itself rather than using the library's delegate invocation (fixed in 3.8.86/87), and we send no images or stop sequences (3.8.83). Verified with the 71 tool tests and the 7 LLM evals on ministral-8b-latest.
+
 ## 2026-11-04 — LlmTornado 3.8.82, DevExpress 26.1.6
 
 - **AI-013** — LlmTornado 3.8.68 → 3.8.82 (twelve upstream releases; what they change for us is in [DOCS/REVIEW-2026-11-04-llmtornado.md](DOCS/REVIEW-2026-11-04-llmtornado.md)). Model picker: Claude Opus 5.5, Sonnet 5.5 and Haiku 5.5 added from the library's typed constants; Claude Opus 4.8 removed. The usage log lines report cache-read tokens next to input and output. Verified with the 71 tool tests and the 7 LLM evals on gpt-5.5, claude-sonnet-5-5 and ministral-8b-latest.
